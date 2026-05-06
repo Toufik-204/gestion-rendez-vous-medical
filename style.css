@@ -1,0 +1,7 @@
+body{font-family:Arial;background:#f0f0f0;padding:20px;}
+form,.search,table{background:#fff;padding:15px;margin-bottom:20px;border:1px solid #ccc;}
+label{font-weight:bold;}input,select,button{width:100%;padding:6px;margin-top:4px;}
+.error{color:red;font-size:12px;}button{background:#0d6efd;color:#fff;border:none;padding:8px;cursor:pointer;}
+table{width:100%;border-collapse:collapse;}th,td{border:1px solid #ccc;padding:8px;text-align:center;}
+tbody tr:hover{background:#d4edda;}
+.btn-delete{background:#dc3545;color:white;padding:5px;}.btn-edit{background:#0d6efd;color:white;padding:5px;margin-bottom:4px;}

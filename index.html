@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Prise de rendez-vous médical</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h3>Prise de rendez-vous médical</h3>
+<form id="form">
+  <label>Nom complet</label>
+  <input id="nom"><small class="error" id="errNom"></small>
+  <label>Téléphone</label>
+  <input id="tel"><small class="error" id="errTel"></small>
+  <label>Spécialité</label>
+  <select id="spec"></select><small class="error" id="errSpec"></small>
+  <label>Date</label>
+  <input type="date" id="date"><small class="error" id="errDate"></small>
+  <button>Ajouter le rendez-vous</button>
+</form>
+<div class="search"><input id="rech" placeholder="Rechercher par nom ou spécialité ..."></div>
+<table>
+<thead><tr><th>Nom</th><th>Téléphone</th><th>Spécialité</th><th>Date</th><th>Action</th></tr></thead>
+<tbody id="tbody"></tbody>
+</table>
+<script src="script.js"></script>
+</body></html>
